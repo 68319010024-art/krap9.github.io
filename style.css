@@ -1,0 +1,92 @@
+/* รีเซ็ตค่าเริ่มต้น */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+}
+
+/* ================= ส่วนคำสั่งสำคัญที่ทำให้เมนูติดด้านบน ================= */
+header {
+    position: fixed;      /* ทำให้ธาตุนี้ตรึงอยู่กับที่บนหน้าจอ */
+    top: 0;               /* ติดขอบบนสุด */
+    left: 0;              /* ชิดขอบซ้าย */
+    width: 100%;          /* แผ่เต็มความกว้างหน้าจอ */
+    background: #0d6efd;  /* สีน้ำเงินหลัก */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* เพิ่มเงาด้านล่างให้เมนูดูมีมิติ */
+    z-index: 1000;        /* ทำให้อยู่ชั้นบนสุด ไม่โดนเนื้อหาอื่นทับ */
+}
+
+/* จัดวางสัดส่วนในแถบเมนู */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo h2 {
+    color: white;
+    padding: 15px 0;
+    font-size: 1.4rem;
+}
+
+/* จัดการรายการเมนู */
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 20px 15px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* เอฟเฟกต์เมื่อเมาส์ชี้ (Hover) */
+.nav-links li a:hover {
+    background: #084298;
+    color: #e0e0e0;
+}
+
+/* ================= ส่วนเนื้อหา (Content Padding) ================= */
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 20px 40px 20px; /* สำคัญ: ต้องดัน padding-top ลงมาเพื่อไม่ให้เมนู Fixed บังเนื้อหาด้านบน */
+    text-align: center;
+}
+
+.content h1 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.content p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* กล่องเนื้อหาจำลองสำหรับทดสอบ Scroll */
+.dummy-box {
+    background: white;
+    height: 400px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #aaa;
+    border-radius: 8px;
+    border: 2px dashed #ddd;
+}
